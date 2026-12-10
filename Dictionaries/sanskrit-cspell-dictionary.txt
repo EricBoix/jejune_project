@@ -1,0 +1,42 @@
+# Sanskrit CSpell dictionary
+# https://cspell.org/docs/dictionaries
+# (includes ascii foldings)
+advaya
+arhant
+Asanga's
+Avatamsaka
+bodhicitta
+bodhicittas
+Bodhisattvabhumi
+bodhisattvas
+bodhisattvayana
+Buddhadharma
+chakra
+chakral
+chakras
+dakini
+dharmakaya
+dhyanas
+dhyani
+Ekayana
+garudas
+hatha
+kriyas
+mahamudra
+nagas
+nirmanakaya
+Nisargadatta
+Nisargadatta's
+Padmasambhava
+Padmasambhava's
+paramitas
+sambhogakaya
+shunyata
+siddhi
+siddhis
+sushumna
+vajra
+Vajraya
+Vajrayana
+yana
+yanas
