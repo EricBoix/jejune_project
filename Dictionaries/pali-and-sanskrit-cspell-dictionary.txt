@@ -1,0 +1,12 @@
+# Pali and Sanskrit CSpell dictionary
+# Terms that belong to both languages
+# https://cspell.org/docs/dictionaries
+# (includes ascii foldings)
+# https://en.wikipedia.org/wiki/Enlightenment_in_Buddhism
+bodhi
+# https://en.wikipedia.org/wiki/Upāsaka
+Upasaka
+Upāsaka
+# https://en.wikipedia.org/wiki/Upaya
+Upaya
+Upāya

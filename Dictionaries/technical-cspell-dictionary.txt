@@ -1,0 +1,9 @@
+# Technical CSpell dictionary
+# https://cspell.org/docs/dictionaries
+# (tooling and ecosystem terms shared by the jejune_doc_* books)
+nltk
+pypdf
+pytest
+runme
+toplevel
+venv

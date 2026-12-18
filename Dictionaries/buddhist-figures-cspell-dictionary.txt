@@ -104,6 +104,8 @@ Subhuti
 Sumedho
 # https://en.wikipedia.org/wiki/Takuan_Sōhō
 Takuan
+# https://en.wikipedia.org/wiki/Tara_(Buddhism)
+Tārā
 # https://en.wikipedia.org/wiki/Sayadaw_U_Tejaniya
 Tejaniya
 # https://en.wikipedia.org/wiki/Tetsugen_Doko

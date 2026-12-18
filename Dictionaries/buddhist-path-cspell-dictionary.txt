@@ -1,0 +1,24 @@
+# Buddhist path CSpell dictionary
+# https://cspell.org/docs/dictionaries
+
+## Honorific terms
+# https://en.wikipedia.org/wiki/Ajahn
+Ajahn
+# (no Wikipedia page for the honorific: the page named Ashin is a singer)
+Ashin
+# https://en.wikipedia.org/wiki/Bhante
+Bhaddanta
+# https://en.wikipedia.org/wiki/Geshe
+Geshe
+# https://en.wikipedia.org/wiki/Karmapa
+Karmapa
+# https://en.wikipedia.org/wiki/Thero
+Mahathera
+Mahāthera
+# https://en.wikipedia.org/wiki/Rinpoche
+Rinpoche
+# https://en.wikipedia.org/wiki/Sayadaw
+Sayadaw
+Sayadawgyi
+# https://en.wikipedia.org/wiki/Sensei
+Sensei

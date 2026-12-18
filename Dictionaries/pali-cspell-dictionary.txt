@@ -1,102 +1,247 @@
 # Pali CSpell dictionary
 # https://cspell.org/docs/dictionaries
 # (includes ascii foldings)
-abhi
+# https://en.wikipedia.org/wiki/Theravada_Abhidhamma
+Abhidhamma
+# https://en.wikipedia.org/wiki/The_unanswerable_questions
 acinteyya
-Acintita
-Agga
+# https://en.wikipedia.org/wiki/Ājīvika
 Ajivaka
-Amāra
+ajivatthamaka
+ājīvaṭṭhamaka
+# https://en.wikipedia.org/wiki/Anāgāmi
 anagami
 anagamihood
 anagamis
+anāgāmi
+# https://en.wikipedia.org/wiki/Anapanasati
+anapanasati
+ānāpānasati
+# https://en.wikipedia.org/wiki/Anattā
 anatta
+anattā
+# https://en.wikipedia.org/wiki/Aṅguttara_Nikāya
 Anguttara
-Anupada
+Aṅguttara
+# https://en.wikipedia.org/wiki/Impermanence
+anicca
+# https://en.wikipedia.org/wiki/Arhat
 arahant
 arahants
 arahantship
 arahat
 Arahato
-arupa
-Ayya
-Bhagavato
+# https://en.wikipedia.org/wiki/Bhante
 Bhante
+# https://en.wikipedia.org/wiki/Bhavana
 bhavana
+bhāvanā
+# https://en.wikipedia.org/wiki/Bhikkhu
 bhikkhu
+bhikkhus
+# https://en.wikipedia.org/wiki/Bhikkhunī
 bhikkhuni
+bhikkhunī
+# https://en.wikipedia.org/wiki/Bhūmi_(Buddhism)
 bhumi
 bhumis
-bodhi
-Brahm
-Catuḥśataka
-danta
+bhūmi
+bhūmis
+# https://en.wikipedia.org/wiki/Citta
+citta
+cittas
+# https://en.wikipedia.org/wiki/Dāna
+dana
+dāna
+# https://en.wikipedia.org/wiki/Dharma
 dhamma
-Dhammaṃ
 dhammas
+Dhammam
+Dhammaṃ
+# https://en.wikipedia.org/wiki/Dhammacakkappavattana_Sutta
+Dhammacakkappavattana
+# https://en.wikipedia.org/wiki/Dīgha_Nikāya
+Digha
+Dīgha
+# https://en.wikipedia.org/wiki/Duḥkha
 dukkha
-Dukkha
-gacchāmi
+# https://en.wikipedia.org/wiki/Ekaggata
+ekagata
+ekagatā
+ekaggata
+ekaggatā
+# https://en.wikipedia.org/wiki/Iddhi
+iddhi
 iddhis
-javana
-javanas
+# https://en.wikipedia.org/wiki/Dhyana_in_Buddhism
 jhana
 jhanas
 jhanic
+jhāna
+jhānas
+arupa
+arūpa
+# https://en.wikipedia.org/wiki/Karma_in_Buddhism
+kamma
+# https://en.wikipedia.org/wiki/Metta_Sutta
+Karaniya
+# https://en.wikipedia.org/wiki/Karuṇā
 karuna
-Kasi
+karuṇā
+# https://en.wikipedia.org/wiki/Kammaṭṭhāna
 kasina
 kasinas
-kayas
-kharas
+kasiṇa
+kasiṇas
+# https://en.wikipedia.org/wiki/Kleshas_(Buddhism)
 kilesa
 kilesas
-lobha
-lokas
+# https://en.wikipedia.org/wiki/Buddhist_paths_to_liberation
 magga
-maha
-Mahathera
-moha
+# https://en.wikipedia.org/wiki/Maitrī
+metta
+mettā
+# https://en.wikipedia.org/wiki/Mudita
 mudita
-Namo
-nana
-Ñana
-nanas
-nanic
+muditā
+# https://en.wikipedia.org/wiki/Nirvana
 nibbana
 nibbāna
 nibbanic
+# https://en.wikipedia.org/wiki/Nikāya
 Nikaya
 Nikāya
+# https://en.wikipedia.org/wiki/Nimitta
 nimitta
+# https://en.wikipedia.org/wiki/Sutta_Nipata
+Nipata
+Nipāta
+# https://en.wikipedia.org/wiki/Nirodha
 nirodha
-nissarana
+# https://en.wikipedia.org/wiki/Pali
 pali
-Pali
 Pāḷi
+# https://en.wikipedia.org/wiki/Prajñā_(Buddhism)
 panna
+paññā
+# https://en.wikipedia.org/wiki/Pāramitā
 paramis
-phala
+pāramī
+pāramīs
+# https://en.wikipedia.org/wiki/Pāṭimokkha
+Patimokkha
+Pātimokkha
+# https://en.wikipedia.org/wiki/Pīti
+piti
+pīti
+# https://en.wikipedia.org/wiki/Rūpa
 rupa
+rūpa
+# https://en.wikipedia.org/wiki/Sadhu
+sadhu
+sādhu
+# https://en.wikipedia.org/wiki/Sakadagami
 sakadagami
+sakadāgāmi
+# https://en.wikipedia.org/wiki/Samadhi
+samadhi
 samādhi
+# https://en.wikipedia.org/wiki/Samatha-vipassanā
 samatha
-Sammā-Sambuddhassa
-Saṁyutta
-saraṇaṃ
-Satipatthana
 shamatha
+vipassana
+vipassanā
+# https://en.wikipedia.org/wiki/Saṃyutta_Nikāya
+Saṁyutta
+# https://en.wikipedia.org/wiki/Refuge_in_Buddhism
+saraṇaṃ
+saranam
+gacchami
+gacchāmi
+# https://en.wikipedia.org/wiki/Satipatthana
+Satipatthana
+Satipaṭṭhāna
+# https://en.wikipedia.org/wiki/Buddhist_ethics
 sila
+sīla
+# https://en.wikipedia.org/wiki/Sotāpanna
 sotapanna
-suddhavasa
-Susimaparibbājakasutta
+sotāpanna
+# https://en.wikipedia.org/wiki/Taṇhā
 tanha
+taṇhā
+# https://en.wikipedia.org/wiki/Thero
 Thera
+# https://en.wikipedia.org/wiki/Theravada
 Theravadan
 Theravadin
 Theravadins
+# https://en.wikipedia.org/wiki/Upekṣā
 upekkha
+upekkhā
+# https://en.wikipedia.org/wiki/Vedanā
 vedana
+vedanā
+# https://en.wikipedia.org/wiki/Vihāra
 vihara
 viharas
+vihāra
+vihāras
+# https://en.wikipedia.org/wiki/Vinaya
 Vinaya
+# https://en.wikipedia.org/wiki/Visuddhimagga
+Visuddhimagga
+# https://en.wikipedia.org/wiki/Vitarka-vicāra
+vitakka
+vicara
+vicāra
+# (no Wikipedia page for the terms below)
+abhi
+Acintita
+Agga
+Amāra
+Anupada
+Ayya
+bala
+Bhagavato
+Brahm
+Catuḥśataka
+danta
+ekodibhava
+ekodibhāva
+javana
+javanas
+Kasi
+kayas
+kharas
+kuti
+kuṭi
+kutis
+kuṭis
+lobha
+lokas
+maha
+moha
+Namo
+nana
+Ñana
+ñāṇa
+nanas
+ñanas
+ñāṇas
+nanic
+nissarana
+Panditarama
+Paṇḍitārāma
+phala
+Sambuddhassa
+Samma
+Sammā
+Sammā-Sambuddhassa
+suddhavasa
+sukha
+Susimaparibbājakasutta
+upacara
+upacāra
+vicaya
+viriya

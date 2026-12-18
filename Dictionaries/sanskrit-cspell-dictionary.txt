@@ -40,3 +40,33 @@ Vajraya
 Vajrayana
 yana
 yanas
+
+### Probably Sanskrit
+# https://en.wikipedia.org/wiki/Bhāvanākrama
+Bhavanakrama
+Bhāvanākrama
+# https://en.wikipedia.org/wiki/Kleshas_(Buddhism)
+kleshas
+kleśas
+# https://en.wikipedia.org/wiki/Laṅkāvatāra_Sūtra
+Lanavatara
+Laṅāvatāra
+Lankavatara
+Laṅkāvatāra
+# https://en.wikipedia.org/wiki/Prana
+prana
+prāṇa
+# https://en.wikipedia.org/wiki/Samatha-vipassanā
+śamatha
+# https://en.wikipedia.org/wiki/Saṃsāra
+samsara
+saṃsāra
+# https://en.wikipedia.org/wiki/Skandha
+skandas
+skandhas
+# https://en.wikipedia.org/wiki/Sutra
+Sutra
+Sūtra
+# https://en.wikipedia.org/wiki/Yogachara
+Yogacara
+Yogācāra
