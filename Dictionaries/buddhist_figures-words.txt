@@ -34,6 +34,7 @@ Goldstein
 Gutei
 # https://en.wikipedia.org/wiki/Gyaltsab_Je
 Gyel-tsap
+Gyel-Tsap
 # https://en.wikipedia.org/wiki/Hakuin_Ekaku
 Hakuin
 # https://en.wikipedia.org/wiki/Thích_Nhất_Hạnh
