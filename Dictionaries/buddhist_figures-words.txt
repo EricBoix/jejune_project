@@ -1,0 +1,121 @@
+# Buddhist figures with a Wikipedia page
+# Format: annotated "code spell checker" dictionary
+# https://en.wikipedia.org/wiki/Ānanda
+Ananda
+# https://en.wikipedia.org/wiki/Aryadeva
+Aryadeva
+Āryadeva
+# https://en.wikipedia.org/wiki/Asanga
+Asanga
+# https://en.wikipedia.org/wiki/Bankei_Yōtaku
+Bankei
+# https://en.wikipedia.org/wiki/Mazu_Daoyi
+Baso
+# https://en.wikipedia.org/wiki/Bassui_Tokushō
+Bassui
+# https://en.wikipedia.org/wiki/Buddhaghosa
+Buddhaghosa
+# https://en.wikipedia.org/wiki/Dōgen
+Dogen
+# https://en.wikipedia.org/wiki/Ogino_Dokuon
+Dokuon
+# https://en.wikipedia.org/wiki/Wumen_Huikai
+Ekai
+Mumon
+# https://en.wikipedia.org/wiki/Gasan_Jōseki
+Gasan
+# https://en.wikipedia.org/wiki/Gempō_Yamamoto
+Gempo
+# https://en.wikipedia.org/wiki/S._N._Goenka
+Goenka
+# https://en.wikipedia.org/wiki/Joseph_Goldstein_(writer)
+Goldstein
+# https://en.wikipedia.org/wiki/Juzhi_Yizhi
+Gutei
+# https://en.wikipedia.org/wiki/Gyaltsab_Je
+Gyel-tsap
+# https://en.wikipedia.org/wiki/Hakuin_Ekaku
+Hakuin
+# https://en.wikipedia.org/wiki/Thích_Nhất_Hạnh
+Thich
+Nhat
+Hanh
+# https://en.wikipedia.org/wiki/Budai
+Hotei
+# https://en.wikipedia.org/wiki/Baizhang_Huaihai
+Hyakujo
+# https://en.wikipedia.org/wiki/Ikkyū
+Ikkyu
+# https://en.wikipedia.org/wiki/Guishan_Lingyou
+Isan
+# https://en.wikipedia.org/wiki/Zhaozhou_Congshen
+Joshu
+# https://en.wikipedia.org/wiki/Kamalaśīla
+Kamalasila
+Kamalaśīlā
+# https://en.wikipedia.org/wiki/Mahākāśyapa
+Kashapa
+# https://en.wikipedia.org/wiki/Keichū
+Keichu
+# https://en.wikipedia.org/wiki/Jack_Kornfield
+Kornfield
+# https://en.wikipedia.org/wiki/Imakita_Kosen
+Kosen
+# https://en.wikipedia.org/wiki/Xiangyan_Zhixian
+Kyogen
+# https://en.wikipedia.org/wiki/Kyozan_Joshu_Sasaki
+Kyozan
+# https://en.wikipedia.org/wiki/Mahasi_Sayadaw
+Mahasi
+# https://en.wikipedia.org/wiki/U_Vimala
+Mogok
+# https://en.wikipedia.org/wiki/Nyogen_Senzaki
+Nyogen
+Senzaki
+# https://en.wikipedia.org/wiki/Huangbo_Xiyun
+Obaku
+# https://en.wikipedia.org/wiki/U_Pandita
+Pandita
+# https://en.wikipedia.org/wiki/3rd_Karmapa,_Rangjung_Dorje
+Rangjung
+# https://en.wikipedia.org/wiki/Ryōkan
+Ryokan
+# https://en.wikipedia.org/wiki/Sharon_Salzberg
+SALZBERG
+# https://en.wikipedia.org/wiki/Sengai
+Sengai
+# https://en.wikipedia.org/wiki/Xuefeng_Yicun
+Seppo
+# https://en.wikipedia.org/wiki/Soyen_Shaku
+Shaku
+Soyen
+# https://en.wikipedia.org/wiki/The_Buddha
+Shakyamuni
+# https://en.wikipedia.org/wiki/Sheng-yen
+Sheng
+# https://en.wikipedia.org/wiki/Shinzen_Young
+Shinzen
+# https://en.wikipedia.org/wiki/Dōkyō_Etan
+Shoju
+# https://en.wikipedia.org/wiki/Subhūti
+Subhuti
+# https://en.wikipedia.org/wiki/Ajahn_Sumedho
+Sumedho
+# https://en.wikipedia.org/wiki/Takuan_Sōhō
+Takuan
+# https://en.wikipedia.org/wiki/Sayadaw_U_Tejaniya
+Tejaniya
+# https://en.wikipedia.org/wiki/Tetsugen_Doko
+Tetsugen
+# https://en.wikipedia.org/wiki/Christopher_Titmuss
+Titmuss
+# https://en.wikipedia.org/wiki/Deshan_Xuanjian
+Tokusan
+# https://en.wikipedia.org/wiki/Dongshan_Liangjie
+Tozan
+# https://en.wikipedia.org/wiki/Yunmen_Wenyan
+Ummon
+# https://en.wikipedia.org/wiki/Vimalakirti
+Vimalakirti
+# https://en.wikipedia.org/wiki/Gotō_Zuigan
+Zuigan
