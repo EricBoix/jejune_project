@@ -70,3 +70,8 @@ Sūtra
 # https://en.wikipedia.org/wiki/Yogachara
 Yogacara
 Yogācāra
+# https://en.wikipedia.org/wiki/Shakya
+Shakya
+Shakyas
+Śākya
+Śākyas
