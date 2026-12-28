@@ -22,7 +22,7 @@ Purpose of the project: never let the [monkey](https://en.wikipedia.org/wiki/Mon
   - [jejune_neo4j_docker](https://github.com/EricBoix/jejune_neo4j_docker)
   - [jejune_markdown_browser](https://github.com/EricBoix/jejune_markdown_browser)
   - [jejune_kg-graph_viewer](https://github.com/EricBoix/jejune_kg-graph_viewer)
-  - [jj_neo4j_to_rdf_ttl](https://github.com/EricBoix/jj_neo4j_to_rdf_ttl)
+  - [jejune_neo4j_to_rdf_ttl](https://github.com/EricBoix/jejune_neo4j_to_rdf_ttl)
   - [jejune_docs_server](https://github.com/EricBoix/jejune_docs_server):
     HTTP service (REST + Swagger) that bakes designated `jejune_doc_*` repositories and exposes
     their original PDF (when it exists), converted markdown, various available chunks and 
