@@ -75,3 +75,6 @@ Shakya
 Shakyas
 Śākya
 Śākyas
+# https://en.wikipedia.org/wiki/Noble_Eightfold_Path
+marga
+mārga

@@ -18,3 +18,5 @@ Tathāgatas
 # https://en.wikipedia.org/wiki/Nirgrantha
 Nigrantha
 Nigranthas
+# https://en.wikipedia.org/wiki/Four_Noble_Truths
+Samudaya
